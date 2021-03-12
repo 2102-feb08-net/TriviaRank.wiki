@@ -40,12 +40,12 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Average (Correct answers/total questions)
 
 ### Game
-* GameId (Unique)
+* GameId (PK)
 * GameCreatedDate
 
 ### GamePlayers
-* GameId
-* PlayerId
+* GameId (FK)
+* PlayerId (FK)
 
 ### Game_Details
 * QuestionId (Unique)
