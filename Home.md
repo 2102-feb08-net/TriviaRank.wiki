@@ -50,4 +50,4 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * GameType
 * TotalQuestions
 
-### Questions from Trivia API
+### Questions from Open Trivia API
