@@ -19,6 +19,9 @@ Trivia rank is a platform to rank your trivia skills.
 
 ## Base Features
 * Create account
+* Create games
+* View leaderboards
 
 ## Future Features
 * Adding friends
+* Making games public or private
