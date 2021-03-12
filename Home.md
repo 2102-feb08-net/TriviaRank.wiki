@@ -17,7 +17,7 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Azure Pipeline
 * Azure Database
 
-## Base Features
+## Basic Features
 * Create account
 * User Authentication
 * Create trivia games with other users
@@ -30,7 +30,7 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Additional game modes
 * User account balance and winning prize money
 
-## Base Database Schema
+## Basic Database Schema
 
 ### User
 * UserId (PK)
