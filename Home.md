@@ -32,16 +32,17 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 
 ## Database Schema
 
-### Player
-* PlayerId (PK)
+### User
+* UserId (PK)
 * Username
 * Password (not sure how this works with Auth0/Okta)
 * Birthday
 * Points
 
-### GamePlayers
+### GameUsers
+* ID (PK)
 * GameId (FK -> Game)
-* PlayerId (FK -> Player)
+* UserId (FK -> User)
 * TotalCorrect
 
 ### Game
@@ -53,8 +54,8 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 
 ### UserMessage
 * MessageId (PK)
-* FromId (FK -> Player)
-* ToId (FK -> Player)
+* FromId (FK -> User)
+* ToId (FK -> User)
 * Body
 * Date
 
