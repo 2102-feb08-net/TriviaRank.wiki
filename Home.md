@@ -24,4 +24,6 @@ Trivia rank is a platform to rank your trivia skills.
 
 ## Future Features
 * Adding friends
+* User Authentication
+* Messaging
 * Making games public or private
