@@ -1,7 +1,7 @@
 # Welcome to TriviaRank!
 
 ## What is TriviaRank?
-Trivia rank is a platform to rank your trivia skills.
+Trivia rank is a platform to rank your trivia skills. Play different trivia games with your friends and get ranked amongst each other and globally.
 
 ## What can you do with TriviaRank?
 * Create your own account
@@ -20,7 +20,7 @@ Trivia rank is a platform to rank your trivia skills.
 ## Base Features
 * Create account
 * User Authentication
-* Create games
+* Create trivia games with other users
 * View leaderboards
 
 ## Future Features
