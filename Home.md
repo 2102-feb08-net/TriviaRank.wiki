@@ -41,13 +41,13 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 ### GamePlayers
 * GameId (FK)
 * PlayerId (FK)
-* AmountCorrect
-* AmountTotal
+* TotalCorrect
 
 ### Game
 * GameId (PK)
 * GameCreatedDate
 * GameEndDate
 * GameType
+* TotalQuestions
 
 ### Questions from Trivia API
