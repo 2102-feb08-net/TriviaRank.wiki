@@ -30,7 +30,7 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Additional game modes
 * User account balance and winning prize money
 
-## Databases
+## Database Schema
 ### Players
 * Player ID (PK)
 * Username
@@ -38,15 +38,15 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Birthday
 * Average (Correct answers/total questions)
 
-### Game
-* GameId (PK)
-* GameCreatedDate
-
 ### GamePlayers
 * GameId (FK)
 * PlayerId (FK)
 
-### Game_Details
+### Game
+* GameId (PK)
+* GameCreatedDate
+
+### GameDetails
 * QuestionId (Unique)
 * Question
 * Difficulty
