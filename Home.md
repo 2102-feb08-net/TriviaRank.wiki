@@ -36,7 +36,7 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Password
 * Age
 * Games
-* Average (correct answers/total questions)
+* Average (Correct answers/total questions)
 
 ### Games
 * Player (FK to Players)
@@ -46,11 +46,11 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * GameId (Unique)
 
 ### Game_Details
-* QuestionId
+* QuestionId (Unique)
 * Question
 * Difficulty
 * Category
-* Percent (correct answers/total questions)
+* Percent (Correct answers/total questions)
 
 ### Composite Key
 * GameId (Many)
