@@ -1,4 +1,4 @@
-# Welcome to the TriviaRank!
+# Welcome to TriviaRank!
 
 ## What is TriviaRank?
 Trivia rank is a platform to rank your trivia skills.
@@ -10,7 +10,7 @@ Trivia rank is a platform to rank your trivia skills.
 * Make friends (stretch goal)
 
 
-## Technologies used to in implementing TriviaRank
+## Technologies used in implementing TriviaRank
 * Angular
 * C#/.NET5.0
 * EF Core
