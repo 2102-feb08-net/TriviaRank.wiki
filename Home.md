@@ -29,3 +29,29 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Making games public or private
 * Additional game modes
 * User account balance and winning prize money
+
+Databases
+-Players
+--Username (Unique)
+--Password
+--Age
+--Games
+--Average (correct answers/total questions)
+
+-Games
+--Player (FK to Players)
+--Player (FK to Players)
+--Player (FK to Players)
+--Player (FK to Players)
+--GameId (Unique)
+
+-Game_Details
+--QuestionId
+--Question
+--Difficulty
+--Category
+--Percent (correct answers/total questions)
+
+-Composite Key
+--GameId (Many)
+--QuestionId (Many)
