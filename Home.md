@@ -52,9 +52,9 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * TotalQuestions
 
 ### UserMessage
-* MessageId
-* FromId
-* ToId
+* MessageId (PK)
+* FromId (FK)
+* ToId (FK)
 * Body
 * Date
 
