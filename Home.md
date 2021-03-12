@@ -32,11 +32,11 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 
 ## Databases
 ### Players
-## Username (Unique)
-## Password
-## Age
-## Games
-## Average (correct answers/total questions)
+* Username (Unique)
+* Password
+* Age
+* Games
+* Average (correct answers/total questions)
 
 ### Games
 * Player (FK to Players)
