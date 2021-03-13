@@ -69,13 +69,12 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * FriendId (FK -> User)
 
 ### GameInviteOutbox
-* InviteeId (FK -> User)
 * InvitedId (FK -> User)
 * Date
 * GameId
 
 ### FriendInviteOutbox
-* InviteeId (FK -> User)
+* InviterId (FK -> User)
 * InvitedId (FK -> User)
 * Date
 
