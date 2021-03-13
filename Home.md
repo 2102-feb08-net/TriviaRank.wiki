@@ -41,6 +41,12 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Password (not sure how this works with Auth0/Okta)
 * Birthday
 * Points
+* Answered A
+* Answered B
+* Answered C
+* Answered D
+* Answered True
+* Answered False
 
 ### GameUsers
 * ID (PK)
@@ -56,6 +62,13 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * GameMode
 * TotalQuestions
 * IsPublic
+
+### Question
+* Id (FK -> from API)
+* Player 1 Answer
+* Player 2 Answer
+* Player 3 Answer
+* Player 4 Answer
 
 ### UserMessage
 * MessageId (PK)
