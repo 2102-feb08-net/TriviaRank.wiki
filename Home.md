@@ -71,6 +71,7 @@ Selecting the exit site option will exit the user from the site.
 
 ### Game
 * GameId (PK)
+* GameName 
 * OwnerId (FK -> User)
 * StartDate
 * EndDate
