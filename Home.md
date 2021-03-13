@@ -41,12 +41,6 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Password (not sure how this works with Auth0/Okta)
 * Birthday
 * Points
-* Answered A
-* Answered B
-* Answered C
-* Answered D
-* Answered True
-* Answered False
 
 ### UserStatistics
 * UserId
