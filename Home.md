@@ -62,4 +62,8 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Body
 * Date
 
+### Friends
+* UserId (FK -> User)
+* FriendId (FK -> User)
+
 ### Questions from Open Trivia API
