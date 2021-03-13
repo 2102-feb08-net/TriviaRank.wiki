@@ -34,7 +34,7 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Predictive features
 
 ## Workflow
-A user can create an account or enter their account info into the TriviaRank homepage to access the page.  From there they are greeted with a page that shows options to "view user statistics","view games completed", "open games", "games invited to", "view friends", "update settings" or exit the site.  
+A user can create an account or enter their account info into the TriviaRank homepage to access it.  From there they are greeted with a page that shows options to "view user statistics","view games completed", "open games", "games invited to", "view friends", "update settings" or exit the site.  
 
 Selecting the "view user statistics" will show the user their details, the number of games won, and the statistics of a chosen answer.
 
