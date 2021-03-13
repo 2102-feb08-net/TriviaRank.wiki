@@ -33,6 +33,21 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * User account balance and winning prize money
 * Predictive features
 
+## Workflow
+A user can create an account or enter their account info into the TriviaRank homepage to access the page.  From there they are greeted with a page that shows options to "view user statistics","view games completed", "open games", "games invited to", "view friends", "update settings" or exit the site.  
+
+Selecting the "view user statistics" will show the user their details, the number of games won, and the statistics of a chosen answer.
+
+Selecting the "view games completed" option will show a search box that will display the results of a searched for game, selecting the "open games" will show a search box where all open games to the user can be searched for.  
+
+Selecting the "games invited to" option will display a list of all games that the user has been invited to.  The user can accept or reject the invitation to the game.
+
+Selecting the "view friends" option will show a list of all friends the user has.  From here they are able to send a friend request, message one of their friends, remove one of their friends or invite them to a game.  
+
+Selecting the "update settings" option will allow a user to change their password, username, or to remove their account.
+
+Selecting the exit site option will exit the user from the site.  
+
 ## Basic Database Schema
 
 ### User
