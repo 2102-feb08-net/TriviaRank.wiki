@@ -22,13 +22,16 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * User Authentication
 * Create trivia games with other users
 * View leaderboards
+* Adding friends
+* Messaging friends
+* Making games public/private
+* Choosing game modes and and inviting other friends
+
 
 ## Future Features
-* Adding friends
-* Messaging
-* Making games public or private
-* Additional game modes
+* Group messaging
 * User account balance and winning prize money
+* Predictive features
 
 ## Basic Database Schema
 
