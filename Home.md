@@ -43,6 +43,7 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Points
 
 ### UserStatistics
+* Id (PK)
 * UserId
 * Selection
 * Frequency
@@ -76,15 +77,18 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Date
 
 ### Friends
+* Id (PK)
 * UserId (FK -> User)
 * FriendId (FK -> User)
 
 ### GameInviteOutbox
+* Id (PK)
 * InvitedId (FK -> User)
 * Date
 * GameId
 
 ### FriendInviteOutbox
+* Id (PK)
 * InviterId (FK -> User)
 * InvitedId (FK -> User)
 * Date
