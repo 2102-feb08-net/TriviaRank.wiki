@@ -34,13 +34,17 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Predictive features
 
 ## Workflow
-A user can create an account or enter their account info into the TriviaRank homepage to access it.  From there they are greeted with a page that shows options to "view user statistics","view games completed", "open games", "games invited to", "view friends", "update settings" or exit the site.  
+A user can create an account or enter their account info into the TriviaRank homepage to access it.  From there they are greeted with a page that shows the current leaderboard which is a list of usernames along with their respective total points. There are also options to "view user statistics", "create a new trivia game", "view games completed", "view open games", "games invited to", "view friends", "update settings" or exit the site.  
 
 Selecting the "view user statistics" will show the user their details, the number of games won, and the statistics of a chosen answer.
 
+Selecting "create a new trivia game" will allow the user to create a new trivia game where they can select the difficulty level of the trivia questions, set the game to be public or private, and choose the number of questions. After creating a new game the user is brought to the "view open games".
+
+Selecting "view open games" will allow a user to join a trivia game.  From there they will be able to select their answers to the trivia question by clicking on their respective choice.  Once the game is completed the user is brought back to the view open games screen.  
+
 Selecting the "view games completed" option will show a search box that will display the results of a searched for game, selecting the "open games" will show a search box where all open games to the user can be searched for.  
 
-Selecting the "games invited to" option will display a list of all games that the user has been invited to.  The user can accept or reject the invitation to the game.
+Selecting the "games invited to" option will display a list of all games that the user has been invited to.  The user can accept or reject the invitation to the game.  
 
 Selecting the "view friends" option will show a list of all friends the user has.  From here they are able to send a friend request, message one of their friends, remove one of their friends or invite them to a game.  
 
