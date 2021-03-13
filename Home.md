@@ -48,6 +48,11 @@ Trivia rank is a platform to rank your trivia skills. Play different trivia game
 * Answered True
 * Answered False
 
+### UserStatistics
+* UserId
+* Selection
+* Amount
+
 ### GameUsers
 * ID (PK)
 * GameId (FK -> Game)
