@@ -84,7 +84,7 @@ Selecting the exit site option will exit the user from the site.
 * IsPublic
 
 ### Question
-* Id (FK -> from API)
+* Id (PK -> from API)
 * GameId (FK - > Game)
 * UserId (FK -> User)
 * UserSelected
